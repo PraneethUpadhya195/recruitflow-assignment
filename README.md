@@ -1,7 +1,6 @@
-<<<<<<< HEAD
 # recruitflow-assignment
 This is an assignment repo given by RecruitFlow.
-=======
+
 # Trip Splitter
 
 A strictly typed React + Redux Toolkit + TypeScript web application for splitting shared trip expenses among friends. Data persists in `localStorage` and calculates exact balances down to the last paisa.
