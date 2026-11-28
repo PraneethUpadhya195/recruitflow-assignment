@@ -45,4 +45,3 @@ All monetary calculations use **integer paise** (`100` paise = `₹1.00`) to pre
 ## How AI Tools Were Used
 
 An AI coding assistant was used to scaffold the Vite + TypeScript project, CSS Modules, and Vitest/RTL test files, while money arithmetic, remainder distribution rules, Redux state boundaries, and validation behavior were verified and refined against the specification.
->>>>>>> 5e9fb47 (Initial commit)
