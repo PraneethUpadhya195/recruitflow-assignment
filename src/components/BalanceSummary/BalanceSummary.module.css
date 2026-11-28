@@ -1,0 +1,61 @@
+.section {
+  margin-bottom: var(--space-8);
+}
+
+.heading {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-neutral-800);
+  margin-bottom: var(--space-4);
+}
+
+.list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: var(--space-3);
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding: var(--space-4);
+  background: var(--color-white);
+  border: 1px solid var(--color-neutral-200);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.card.positive {
+  border-left: 4px solid var(--color-success);
+  background: var(--color-success-bg);
+}
+
+.card.negative {
+  border-left: 4px solid var(--color-danger);
+  background: var(--color-danger-bg);
+}
+
+.name {
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-sm);
+  color: var(--color-neutral-800);
+}
+
+.status {
+  font-size: var(--font-size-sm);
+}
+
+.getsBack {
+  color: var(--color-success);
+  font-weight: var(--font-weight-medium);
+}
+
+.owes {
+  color: var(--color-danger);
+  font-weight: var(--font-weight-medium);
+}
+
+.settled {
+  color: var(--color-neutral-500);
+}
